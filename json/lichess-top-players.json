@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-11-28T12:54:13.002775+00:00",
-  "lastSuccessfulUpdate": "2026-11-28T12:54:13.002775+00:00",
+  "updatedAt": "2026-11-28T20:52:46.823640+00:00",
+  "lastSuccessfulUpdate": "2026-11-28T20:52:46.823640+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -50,13 +50,13 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2479,
-          "games": 34760
+          "rating": 2484,
+          "games": 34767
         }
       },
       "rkPerfCount": {
-        "all": 34760,
-        "win": 25502
+        "all": 34767,
+        "win": 25509
       },
       "rkHighestRating": 2570,
       "winRate": 73.37,
@@ -86,16 +86,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2453,
-          "games": 3979
+          "rating": 2454,
+          "games": 3980
         }
       },
       "rkPerfCount": {
-        "all": 3979,
-        "win": 2132
+        "all": 3980,
+        "win": 2133
       },
       "rkHighestRating": 2460,
-      "winRate": 53.58,
+      "winRate": 53.59,
       "rank": 5
     },
     {
@@ -158,16 +158,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2354,
-          "games": 14132
+          "rating": 2348,
+          "games": 14136
         }
       },
       "rkPerfCount": {
-        "all": 14132,
-        "win": 6285
+        "all": 14136,
+        "win": 6288
       },
       "rkHighestRating": 2357,
-      "winRate": 44.47,
+      "winRate": 44.48,
       "rank": 9
     },
     {
@@ -261,40 +261,22 @@
       "rank": 14
     },
     {
-      "id": "nataniel123",
-      "username": "nataniel123",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2302,
-          "games": 69925
-        }
-      },
-      "rkPerfCount": {
-        "all": 69925,
-        "win": 50953
-      },
-      "rkHighestRating": 2395,
-      "winRate": 72.87,
-      "rank": 15
-    },
-    {
       "id": "ayifoz1",
       "username": "ayifoz1",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2296,
-          "games": 152
+          "rating": 2301,
+          "games": 159
         }
       },
       "rkPerfCount": {
-        "all": 152,
-        "win": 122
+        "all": 159,
+        "win": 129
       },
       "rkHighestRating": 2518,
-      "winRate": 80.26,
-      "rank": 16
+      "winRate": 81.13,
+      "rank": 15
     },
     {
       "id": "margarita2015s",
@@ -312,7 +294,43 @@
       },
       "rkHighestRating": 2370,
       "winRate": 72.18,
+      "rank": 16
+    },
+    {
+      "id": "nataniel123",
+      "username": "nataniel123",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2285,
+          "games": 69940
+        }
+      },
+      "rkPerfCount": {
+        "all": 69940,
+        "win": 50965
+      },
+      "rkHighestRating": 2395,
+      "winRate": 72.87,
       "rank": 17
+    },
+    {
+      "id": "suchitpani107",
+      "username": "suchitpani107",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2280,
+          "games": 141
+        }
+      },
+      "rkPerfCount": {
+        "all": 141,
+        "win": 117
+      },
+      "rkHighestRating": 2291,
+      "winRate": 82.98,
+      "rank": 18
     },
     {
       "id": "vibranium18",
@@ -320,17 +338,17 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2276,
-          "games": 11451
+          "rating": 2272,
+          "games": 11461
         }
       },
       "rkPerfCount": {
-        "all": 11451,
-        "win": 6140
+        "all": 11461,
+        "win": 6147
       },
       "rkHighestRating": 2301,
-      "winRate": 53.62,
-      "rank": 18
+      "winRate": 53.63,
+      "rank": 19
     },
     {
       "id": "peanutbutter12345",
@@ -348,24 +366,6 @@
       },
       "rkHighestRating": 2376,
       "winRate": 65.22,
-      "rank": 19
-    },
-    {
-      "id": "suchitpani107",
-      "username": "suchitpani107",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2269,
-          "games": 122
-        }
-      },
-      "rkPerfCount": {
-        "all": 122,
-        "win": 100
-      },
-      "rkHighestRating": 2291,
-      "winRate": 81.97,
       "rank": 20
     }
   ]
