@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-11-29T10:14:55.446371+00:00",
-  "lastSuccessfulUpdate": "2026-11-29T10:14:55.446371+00:00",
+  "updatedAt": "2026-11-29T19:10:59.328278+00:00",
+  "lastSuccessfulUpdate": "2026-11-29T19:10:59.328278+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -14,16 +14,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2556,
-          "games": 15004
+          "rating": 2557,
+          "games": 15010
         }
       },
       "rkPerfCount": {
-        "all": 15004,
-        "win": 11549
+        "all": 15010,
+        "win": 11555
       },
       "rkHighestRating": 2570,
-      "winRate": 76.97,
+      "winRate": 76.98,
       "rank": 1
     },
     {
@@ -50,13 +50,13 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2484,
-          "games": 34769
+          "rating": 2487,
+          "games": 34771
         }
       },
       "rkPerfCount": {
-        "all": 34769,
-        "win": 25510
+        "all": 34771,
+        "win": 25512
       },
       "rkHighestRating": 2570,
       "winRate": 73.37,
@@ -153,39 +153,39 @@
       "rank": 8
     },
     {
+      "id": "panagiskosmatos",
+      "username": "panagiskosmatos",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2334,
+          "games": 16482
+        }
+      },
+      "rkPerfCount": {
+        "all": 16482,
+        "win": 9979
+      },
+      "rkHighestRating": 2385,
+      "winRate": 60.54,
+      "rank": 9
+    },
+    {
       "id": "mete0ra_return",
       "username": "mete0ra_return",
       "title": null,
       "perfs": {
         "racingKings": {
           "rating": 2331,
-          "games": 1550
+          "games": 1551
         }
       },
       "rkPerfCount": {
-        "all": 1550,
-        "win": 1112
+        "all": 1551,
+        "win": 1113
       },
       "rkHighestRating": 2439,
-      "winRate": 71.74,
-      "rank": 9
-    },
-    {
-      "id": "panagiskosmatos",
-      "username": "panagiskosmatos",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2326,
-          "games": 16470
-        }
-      },
-      "rkPerfCount": {
-        "all": 16470,
-        "win": 9969
-      },
-      "rkHighestRating": 2385,
-      "winRate": 60.53,
+      "winRate": 71.76,
       "rank": 10
     },
     {
@@ -194,16 +194,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2325,
-          "games": 12420
+          "rating": 2316,
+          "games": 12451
         }
       },
       "rkPerfCount": {
-        "all": 12420,
-        "win": 6556
+        "all": 12451,
+        "win": 6577
       },
       "rkHighestRating": 2508,
-      "winRate": 52.79,
+      "winRate": 52.82,
       "rank": 11
     },
     {
@@ -213,15 +213,15 @@
       "perfs": {
         "racingKings": {
           "rating": 2316,
-          "games": 14142
+          "games": 14157
         }
       },
       "rkPerfCount": {
-        "all": 14142,
-        "win": 6289
+        "all": 14157,
+        "win": 6302
       },
       "rkHighestRating": 2357,
-      "winRate": 44.47,
+      "winRate": 44.52,
       "rank": 12
     },
     {
@@ -266,34 +266,34 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2311,
-          "games": 3836
+          "rating": 2309,
+          "games": 3859
         }
       },
       "rkPerfCount": {
-        "all": 3836,
-        "win": 2778
+        "all": 3859,
+        "win": 2795
       },
       "rkHighestRating": 2370,
-      "winRate": 72.42,
+      "winRate": 72.43,
       "rank": 15
     },
     {
-      "id": "nataniel123",
-      "username": "nataniel123",
+      "id": "peanutbutter12345",
+      "username": "Peanutbutter12345",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2297,
-          "games": 69947
+          "rating": 2295,
+          "games": 4016
         }
       },
       "rkPerfCount": {
-        "all": 69947,
-        "win": 50972
+        "all": 4016,
+        "win": 2619
       },
-      "rkHighestRating": 2395,
-      "winRate": 72.87,
+      "rkHighestRating": 2376,
+      "winRate": 65.21,
       "rank": 16
     },
     {
@@ -333,39 +333,39 @@
       "rank": 18
     },
     {
-      "id": "peanutbutter12345",
-      "username": "Peanutbutter12345",
+      "id": "nataniel123",
+      "username": "nataniel123",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2272,
-          "games": 4002
+          "rating": 2263,
+          "games": 69979
         }
       },
       "rkPerfCount": {
-        "all": 4002,
-        "win": 2610
+        "all": 69979,
+        "win": 50996
       },
-      "rkHighestRating": 2376,
-      "winRate": 65.22,
+      "rkHighestRating": 2395,
+      "winRate": 72.87,
       "rank": 19
     },
     {
-      "id": "aayan849",
-      "username": "aayan849",
+      "id": "vibranium18",
+      "username": "Vibranium18",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2259,
-          "games": 5445
+          "rating": 2262,
+          "games": 11487
         }
       },
       "rkPerfCount": {
-        "all": 5445,
-        "win": 3188
+        "all": 11487,
+        "win": 6160
       },
-      "rkHighestRating": 2285,
-      "winRate": 58.55,
+      "rkHighestRating": 2301,
+      "winRate": 53.63,
       "rank": 20
     }
   ]
