@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-11-30T01:54:37.240144+00:00",
-  "lastSuccessfulUpdate": "2026-11-30T01:54:37.240144+00:00",
+  "updatedAt": "2026-11-30T11:28:40.440779+00:00",
+  "lastSuccessfulUpdate": "2026-11-30T11:28:40.440779+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -81,24 +81,6 @@
       "rank": 4
     },
     {
-      "id": "gautham_a",
-      "username": "Gautham_A",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2454,
-          "games": 3980
-        }
-      },
-      "rkPerfCount": {
-        "all": 3980,
-        "win": 2133
-      },
-      "rkHighestRating": 2460,
-      "winRate": 53.59,
-      "rank": 5
-    },
-    {
       "id": "seth_777",
       "username": "seth_777",
       "title": null,
@@ -114,7 +96,7 @@
       },
       "rkHighestRating": 2542,
       "winRate": 72.41,
-      "rank": 6
+      "rank": 5
     },
     {
       "id": "r2300",
@@ -132,6 +114,24 @@
       },
       "rkHighestRating": 2569,
       "winRate": 68.42,
+      "rank": 6
+    },
+    {
+      "id": "gautham_a",
+      "username": "Gautham_A",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2428,
+          "games": 3989
+        }
+      },
+      "rkPerfCount": {
+        "all": 3989,
+        "win": 2137
+      },
+      "rkHighestRating": 2460,
+      "winRate": 53.57,
       "rank": 7
     },
     {
@@ -153,6 +153,24 @@
       "rank": 8
     },
     {
+      "id": "margarita2015s",
+      "username": "Margarita2015s",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2335,
+          "games": 3896
+        }
+      },
+      "rkPerfCount": {
+        "all": 3896,
+        "win": 2826
+      },
+      "rkHighestRating": 2370,
+      "winRate": 72.54,
+      "rank": 9
+    },
+    {
       "id": "panagiskosmatos",
       "username": "panagiskosmatos",
       "title": null,
@@ -168,7 +186,7 @@
       },
       "rkHighestRating": 2385,
       "winRate": 60.54,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "mete0ra_return",
@@ -186,7 +204,7 @@
       },
       "rkHighestRating": 2439,
       "winRate": 71.76,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "cr0c0d1l3",
@@ -204,7 +222,7 @@
       },
       "rkHighestRating": 2508,
       "winRate": 52.82,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "fele007",
@@ -222,7 +240,7 @@
       },
       "rkHighestRating": 2357,
       "winRate": 44.52,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "controllerofficial77",
@@ -240,7 +258,7 @@
       },
       "rkHighestRating": 2472,
       "winRate": 59.89,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "cemalziya027",
@@ -258,24 +276,6 @@
       },
       "rkHighestRating": 2367,
       "winRate": 58.12,
-      "rank": 14
-    },
-    {
-      "id": "margarita2015s",
-      "username": "Margarita2015s",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2311,
-          "games": 3867
-        }
-      },
-      "rkPerfCount": {
-        "all": 3867,
-        "win": 2802
-      },
-      "rkHighestRating": 2370,
-      "winRate": 72.46,
       "rank": 15
     },
     {
@@ -351,21 +351,21 @@
       "rank": 19
     },
     {
-      "id": "aayan849",
-      "username": "aayan849",
+      "id": "cherryghost1108",
+      "username": "cherryghost1108",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2259,
-          "games": 5445
+          "rating": 2275,
+          "games": 5922
         }
       },
       "rkPerfCount": {
-        "all": 5445,
-        "win": 3188
+        "all": 5922,
+        "win": 3214
       },
-      "rkHighestRating": 2285,
-      "winRate": 58.55,
+      "rkHighestRating": 2336,
+      "winRate": 54.27,
       "rank": 20
     }
   ]
