@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-04T18:59:18.475802+00:00",
-  "lastSuccessfulUpdate": "2026-12-04T18:59:18.475802+00:00",
+  "updatedAt": "2026-12-05T01:44:59.689375+00:00",
+  "lastSuccessfulUpdate": "2026-12-05T01:44:59.689375+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -117,6 +117,24 @@
       "rank": 6
     },
     {
+      "id": "gleb_momot",
+      "username": "Gleb_Momot",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2406,
+          "games": 11133
+        }
+      },
+      "rkPerfCount": {
+        "all": 11133,
+        "win": 6557
+      },
+      "rkHighestRating": 2425,
+      "winRate": 58.9,
+      "rank": 7
+    },
+    {
       "id": "margarita2015s",
       "username": "Margarita2015s",
       "title": null,
@@ -132,7 +150,7 @@
       },
       "rkHighestRating": 2401,
       "winRate": 73.34,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "playanotherone",
@@ -150,24 +168,6 @@
       },
       "rkHighestRating": 2433,
       "winRate": 66.68,
-      "rank": 8
-    },
-    {
-      "id": "gleb_momot",
-      "username": "Gleb_Momot",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2398,
-          "games": 11105
-        }
-      },
-      "rkPerfCount": {
-        "all": 11105,
-        "win": 6542
-      },
-      "rkHighestRating": 2425,
-      "winRate": 58.91,
       "rank": 9
     },
     {
@@ -189,24 +189,6 @@
       "rank": 10
     },
     {
-      "id": "panagiskosmatos",
-      "username": "panagiskosmatos",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2346,
-          "games": 16533
-        }
-      },
-      "rkPerfCount": {
-        "all": 16533,
-        "win": 10015
-      },
-      "rkHighestRating": 2385,
-      "winRate": 60.58,
-      "rank": 11
-    },
-    {
       "id": "fele007",
       "username": "Fele007",
       "title": null,
@@ -222,7 +204,7 @@
       },
       "rkHighestRating": 2357,
       "winRate": 44.48,
-      "rank": 12
+      "rank": 11
     },
     {
       "id": "mete0ra_return",
@@ -240,6 +222,24 @@
       },
       "rkHighestRating": 2439,
       "winRate": 71.47,
+      "rank": 12
+    },
+    {
+      "id": "panagiskosmatos",
+      "username": "panagiskosmatos",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2323,
+          "games": 16572
+        }
+      },
+      "rkPerfCount": {
+        "all": 16572,
+        "win": 10034
+      },
+      "rkHighestRating": 2385,
+      "winRate": 60.55,
       "rank": 13
     },
     {
@@ -261,6 +261,24 @@
       "rank": 14
     },
     {
+      "id": "sydneyt",
+      "username": "SydneyT",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2310,
+          "games": 956
+        }
+      },
+      "rkPerfCount": {
+        "all": 956,
+        "win": 647
+      },
+      "rkHighestRating": 2331,
+      "winRate": 67.68,
+      "rank": 15
+    },
+    {
       "id": "peanutbutter12345",
       "username": "Peanutbutter12345",
       "title": null,
@@ -276,24 +294,6 @@
       },
       "rkHighestRating": 2376,
       "winRate": 65.25,
-      "rank": 15
-    },
-    {
-      "id": "sydneyt",
-      "username": "SydneyT",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2302,
-          "games": 946
-        }
-      },
-      "rkPerfCount": {
-        "all": 946,
-        "win": 637
-      },
-      "rkHighestRating": 2331,
-      "winRate": 67.34,
       "rank": 16
     },
     {

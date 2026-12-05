@@ -1,9 +1,9 @@
 {
   "thijsSource": "https://lichess.thijs.com",
   "variant": "Racing Kings",
-  "updatedAt": "2026-12-04T18:59:18.413791+00:00",
-  "lastAttemptedUpdate": "2026-12-04T18:59:18.413791+00:00",
-  "lastSuccessfulUpdate": "2026-12-04T18:59:18.413791+00:00",
+  "updatedAt": "2026-12-05T01:44:59.598329+00:00",
+  "lastAttemptedUpdate": "2026-12-05T01:44:59.598329+00:00",
+  "lastSuccessfulUpdate": "2026-12-05T01:44:59.598329+00:00",
   "health": "healthy",
   "successfulMetrics": [
     "points",
