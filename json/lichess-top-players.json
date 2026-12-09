@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-09T00:05:42.724735+00:00",
-  "lastSuccessfulUpdate": "2026-12-09T00:05:42.724735+00:00",
+  "updatedAt": "2026-12-09T11:15:00.222773+00:00",
+  "lastSuccessfulUpdate": "2026-12-09T11:15:00.222773+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -27,24 +27,6 @@
       "rank": 1
     },
     {
-      "id": "goldenbuzzer1",
-      "username": "goldenbuzzer1",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2459,
-          "games": 314
-        }
-      },
-      "rkPerfCount": {
-        "all": 314,
-        "win": 218
-      },
-      "rkHighestRating": 2616,
-      "winRate": 69.43,
-      "rank": 2
-    },
-    {
       "id": "seth_777",
       "username": "seth_777",
       "title": null,
@@ -60,6 +42,24 @@
       },
       "rkHighestRating": 2542,
       "winRate": 72.41,
+      "rank": 2
+    },
+    {
+      "id": "goldenbuzzer1",
+      "username": "goldenbuzzer1",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2451,
+          "games": 315
+        }
+      },
+      "rkPerfCount": {
+        "all": 315,
+        "win": 218
+      },
+      "rkHighestRating": 2616,
+      "winRate": 69.21,
       "rank": 3
     },
     {
@@ -86,16 +86,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2422,
-          "games": 34863
+          "rating": 2430,
+          "games": 34872
         }
       },
       "rkPerfCount": {
-        "all": 34863,
-        "win": 25566
+        "all": 34872,
+        "win": 25575
       },
       "rkHighestRating": 2570,
-      "winRate": 73.33,
+      "winRate": 73.34,
       "rank": 5
     },
     {
@@ -117,6 +117,24 @@
       "rank": 6
     },
     {
+      "id": "playanotherone",
+      "username": "playanotherone",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2406,
+          "games": 45352
+        }
+      },
+      "rkPerfCount": {
+        "all": 45352,
+        "win": 30240
+      },
+      "rkHighestRating": 2433,
+      "winRate": 66.68,
+      "rank": 7
+    },
+    {
       "id": "cr0c0d1l3",
       "username": "cr0c0d1l3",
       "title": null,
@@ -132,24 +150,6 @@
       },
       "rkHighestRating": 2508,
       "winRate": 53.28,
-      "rank": 7
-    },
-    {
-      "id": "playanotherone",
-      "username": "playanotherone",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2401,
-          "games": 45352
-        }
-      },
-      "rkPerfCount": {
-        "all": 45352,
-        "win": 30240
-      },
-      "rkHighestRating": 2433,
-      "winRate": 66.68,
       "rank": 8
     },
     {
@@ -315,39 +315,39 @@
       "rank": 17
     },
     {
-      "id": "cherryghost1108",
-      "username": "cherryghost1108",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2278,
-          "games": 6141
-        }
-      },
-      "rkPerfCount": {
-        "all": 6141,
-        "win": 3344
-      },
-      "rkHighestRating": 2336,
-      "winRate": 54.45,
-      "rank": 18
-    },
-    {
       "id": "sydneyt",
       "username": "SydneyT",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2271,
-          "games": 1217
+          "rating": 2309,
+          "games": 1259
         }
       },
       "rkPerfCount": {
-        "all": 1217,
-        "win": 822
+        "all": 1259,
+        "win": 859
       },
       "rkHighestRating": 2331,
-      "winRate": 67.54,
+      "winRate": 68.23,
+      "rank": 18
+    },
+    {
+      "id": "cherryghost1108",
+      "username": "cherryghost1108",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2283,
+          "games": 6144
+        }
+      },
+      "rkPerfCount": {
+        "all": 6144,
+        "win": 3347
+      },
+      "rkHighestRating": 2336,
+      "winRate": 54.48,
       "rank": 19
     },
     {
