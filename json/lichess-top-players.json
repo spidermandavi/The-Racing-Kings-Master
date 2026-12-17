@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-17T05:41:54.815551+00:00",
-  "lastSuccessfulUpdate": "2026-12-17T05:41:54.815551+00:00",
+  "updatedAt": "2026-12-17T12:52:55.373880+00:00",
+  "lastSuccessfulUpdate": "2026-12-17T12:52:55.373880+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -351,21 +351,21 @@
       "rank": 19
     },
     {
-      "id": "fele007",
-      "username": "Fele007",
+      "id": "sydneyt",
+      "username": "SydneyT",
       "title": null,
       "perfs": {
         "racingKings": {
           "rating": 2263,
-          "games": 14352
+          "games": 2102
         }
       },
       "rkPerfCount": {
-        "all": 14352,
-        "win": 6356
+        "all": 2102,
+        "win": 1445
       },
-      "rkHighestRating": 2357,
-      "winRate": 44.29,
+      "rkHighestRating": 2338,
+      "winRate": 68.74,
       "rank": 20
     }
   ]
