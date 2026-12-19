@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-19T18:19:55.318298+00:00",
-  "lastSuccessfulUpdate": "2026-12-19T18:19:55.318298+00:00",
+  "updatedAt": "2026-12-19T22:03:00.229895+00:00",
+  "lastSuccessfulUpdate": "2026-12-19T22:03:00.229895+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -153,24 +153,6 @@
       "rank": 8
     },
     {
-      "id": "cemalziya027",
-      "username": "CemalZiya027",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2385,
-          "games": 10186
-        }
-      },
-      "rkPerfCount": {
-        "all": 10186,
-        "win": 5928
-      },
-      "rkHighestRating": 2386,
-      "winRate": 58.2,
-      "rank": 9
-    },
-    {
       "id": "intoxicate",
       "username": "intoxicate",
       "title": null,
@@ -186,6 +168,24 @@
       },
       "rkHighestRating": 2480,
       "winRate": 61.04,
+      "rank": 9
+    },
+    {
+      "id": "cemalziya027",
+      "username": "CemalZiya027",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2361,
+          "games": 10215
+        }
+      },
+      "rkPerfCount": {
+        "all": 10215,
+        "win": 5944
+      },
+      "rkHighestRating": 2387,
+      "winRate": 58.19,
       "rank": 10
     },
     {
@@ -249,12 +249,12 @@
       "perfs": {
         "racingKings": {
           "rating": 2303,
-          "games": 10064
+          "games": 10065
         }
       },
       "rkPerfCount": {
-        "all": 10064,
-        "win": 5880
+        "all": 10065,
+        "win": 5881
       },
       "rkHighestRating": 2318,
       "winRate": 58.43,
@@ -279,6 +279,24 @@
       "rank": 15
     },
     {
+      "id": "eman67",
+      "username": "EMan67",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2300,
+          "games": 2787
+        }
+      },
+      "rkPerfCount": {
+        "all": 2787,
+        "win": 1814
+      },
+      "rkHighestRating": 2300,
+      "winRate": 65.09,
+      "rank": 16
+    },
+    {
       "id": "peanutbutter12345",
       "username": "Peanutbutter12345",
       "title": null,
@@ -294,7 +312,25 @@
       },
       "rkHighestRating": 2376,
       "winRate": 65.27,
-      "rank": 16
+      "rank": 17
+    },
+    {
+      "id": "vibranium18",
+      "username": "Vibranium18",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2285,
+          "games": 11823
+        }
+      },
+      "rkPerfCount": {
+        "all": 11823,
+        "win": 6343
+      },
+      "rkHighestRating": 2301,
+      "winRate": 53.65,
+      "rank": 18
     },
     {
       "id": "aliakbar_2025",
@@ -312,7 +348,7 @@
       },
       "rkHighestRating": 2461,
       "winRate": 60.55,
-      "rank": 17
+      "rank": 19
     },
     {
       "id": "somerandomguy25",
@@ -330,42 +366,6 @@
       },
       "rkHighestRating": 2338,
       "winRate": 48.69,
-      "rank": 18
-    },
-    {
-      "id": "vibranium18",
-      "username": "Vibranium18",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2273,
-          "games": 11789
-        }
-      },
-      "rkPerfCount": {
-        "all": 11789,
-        "win": 6323
-      },
-      "rkHighestRating": 2301,
-      "winRate": 53.63,
-      "rank": 19
-    },
-    {
-      "id": "lion2006-45",
-      "username": "lion2006-45",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2273,
-          "games": 2433
-        }
-      },
-      "rkPerfCount": {
-        "all": 2433,
-        "win": 1517
-      },
-      "rkHighestRating": 2359,
-      "winRate": 62.35,
       "rank": 20
     }
   ]
