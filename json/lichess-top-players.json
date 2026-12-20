@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-20T06:12:15.302445+00:00",
-  "lastSuccessfulUpdate": "2026-12-20T06:12:15.302445+00:00",
+  "updatedAt": "2026-12-20T13:13:18.143348+00:00",
+  "lastSuccessfulUpdate": "2026-12-20T13:13:18.143348+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -104,16 +104,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2410,
-          "games": 1790
+          "rating": 2405,
+          "games": 1806
         }
       },
       "rkPerfCount": {
-        "all": 1790,
-        "win": 1295
+        "all": 1806,
+        "win": 1309
       },
       "rkHighestRating": 2442,
-      "winRate": 72.35,
+      "winRate": 72.48,
       "rank": 6
     },
     {
@@ -153,21 +153,21 @@
       "rank": 8
     },
     {
-      "id": "cemalziya027",
-      "username": "CemalZiya027",
+      "id": "margarita2015s",
+      "username": "Margarita2015s",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2361,
-          "games": 10215
+          "rating": 2365,
+          "games": 5163
         }
       },
       "rkPerfCount": {
-        "all": 10215,
-        "win": 5944
+        "all": 5163,
+        "win": 3714
       },
-      "rkHighestRating": 2387,
-      "winRate": 58.19,
+      "rkHighestRating": 2459,
+      "winRate": 71.93,
       "rank": 9
     },
     {
@@ -225,6 +225,24 @@
       "rank": 12
     },
     {
+      "id": "cemalziya027",
+      "username": "CemalZiya027",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2317,
+          "games": 10323
+        }
+      },
+      "rkPerfCount": {
+        "all": 10323,
+        "win": 6009
+      },
+      "rkHighestRating": 2387,
+      "winRate": 58.21,
+      "rank": 13
+    },
+    {
       "id": "estebanandres",
       "username": "Estebanandres",
       "title": null,
@@ -240,7 +258,25 @@
       },
       "rkHighestRating": 2313,
       "winRate": 60.1,
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "id": "ritvikv15",
+      "username": "ritvikv15",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2304,
+          "games": 9123
+        }
+      },
+      "rkPerfCount": {
+        "all": 9123,
+        "win": 5168
+      },
+      "rkHighestRating": 2306,
+      "winRate": 56.65,
+      "rank": 15
     },
     {
       "id": "law17enforcer1",
@@ -258,7 +294,25 @@
       },
       "rkHighestRating": 2318,
       "winRate": 58.43,
-      "rank": 14
+      "rank": 16
+    },
+    {
+      "id": "sydneyt",
+      "username": "SydneyT",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2301,
+          "games": 2418
+        }
+      },
+      "rkPerfCount": {
+        "all": 2418,
+        "win": 1672
+      },
+      "rkHighestRating": 2338,
+      "winRate": 69.15,
+      "rank": 17
     },
     {
       "id": "eman67",
@@ -276,7 +330,7 @@
       },
       "rkHighestRating": 2304,
       "winRate": 65.15,
-      "rank": 15
+      "rank": 18
     },
     {
       "id": "peanutbutter12345",
@@ -294,7 +348,7 @@
       },
       "rkHighestRating": 2376,
       "winRate": 65.27,
-      "rank": 16
+      "rank": 19
     },
     {
       "id": "vibranium18",
@@ -312,60 +366,6 @@
       },
       "rkHighestRating": 2301,
       "winRate": 53.69,
-      "rank": 17
-    },
-    {
-      "id": "aliakbar_2025",
-      "username": "aliakbar_2025",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2283,
-          "games": 5313
-        }
-      },
-      "rkPerfCount": {
-        "all": 5313,
-        "win": 3217
-      },
-      "rkHighestRating": 2461,
-      "winRate": 60.55,
-      "rank": 18
-    },
-    {
-      "id": "somerandomguy25",
-      "username": "Somerandomguy25",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2280,
-          "games": 3771
-        }
-      },
-      "rkPerfCount": {
-        "all": 3771,
-        "win": 1836
-      },
-      "rkHighestRating": 2338,
-      "winRate": 48.69,
-      "rank": 19
-    },
-    {
-      "id": "lion2006-45",
-      "username": "lion2006-45",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2273,
-          "games": 2433
-        }
-      },
-      "rkPerfCount": {
-        "all": 2433,
-        "win": 1517
-      },
-      "rkHighestRating": 2359,
-      "winRate": 62.35,
       "rank": 20
     }
   ]
