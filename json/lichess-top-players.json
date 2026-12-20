@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-19T22:03:00.229895+00:00",
-  "lastSuccessfulUpdate": "2026-12-19T22:03:00.229895+00:00",
+  "updatedAt": "2026-12-20T00:52:52.040271+00:00",
+  "lastSuccessfulUpdate": "2026-12-20T00:52:52.040271+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -243,6 +243,24 @@
       "rank": 13
     },
     {
+      "id": "estebanandres",
+      "username": "Estebanandres",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2312,
+          "games": 6488
+        }
+      },
+      "rkPerfCount": {
+        "all": 6488,
+        "win": 3898
+      },
+      "rkHighestRating": 2312,
+      "winRate": 60.08,
+      "rank": 14
+    },
+    {
       "id": "law17enforcer1",
       "username": "Law17Enforcer1",
       "title": null,
@@ -258,24 +276,6 @@
       },
       "rkHighestRating": 2318,
       "winRate": 58.43,
-      "rank": 14
-    },
-    {
-      "id": "estebanandres",
-      "username": "Estebanandres",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2303,
-          "games": 6482
-        }
-      },
-      "rkPerfCount": {
-        "all": 6482,
-        "win": 3892
-      },
-      "rkHighestRating": 2303,
-      "winRate": 60.04,
       "rank": 15
     },
     {
@@ -285,15 +285,15 @@
       "perfs": {
         "racingKings": {
           "rating": 2300,
-          "games": 2787
+          "games": 2795
         }
       },
       "rkPerfCount": {
-        "all": 2787,
-        "win": 1814
+        "all": 2795,
+        "win": 1821
       },
-      "rkHighestRating": 2300,
-      "winRate": 65.09,
+      "rkHighestRating": 2304,
+      "winRate": 65.15,
       "rank": 16
     },
     {
@@ -320,16 +320,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2285,
-          "games": 11823
+          "rating": 2289,
+          "games": 11828
         }
       },
       "rkPerfCount": {
-        "all": 11823,
-        "win": 6343
+        "all": 11828,
+        "win": 6348
       },
       "rkHighestRating": 2301,
-      "winRate": 53.65,
+      "winRate": 53.67,
       "rank": 18
     },
     {
