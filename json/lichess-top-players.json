@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-20T18:16:37.000516+00:00",
-  "lastSuccessfulUpdate": "2026-12-20T18:16:37.000516+00:00",
+  "updatedAt": "2026-12-20T22:18:14.220143+00:00",
+  "lastSuccessfulUpdate": "2026-12-20T22:18:14.220143+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -14,16 +14,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2523,
-          "games": 13944
+          "rating": 2532,
+          "games": 13958
         }
       },
       "rkPerfCount": {
-        "all": 13944,
-        "win": 7591
+        "all": 13958,
+        "win": 7603
       },
-      "rkHighestRating": 2523,
-      "winRate": 54.44,
+      "rkHighestRating": 2532,
+      "winRate": 54.47,
       "rank": 1
     },
     {
@@ -86,13 +86,13 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2423,
-          "games": 16788
+          "rating": 2428,
+          "games": 16790
         }
       },
       "rkPerfCount": {
-        "all": 16788,
-        "win": 10193
+        "all": 16790,
+        "win": 10195
       },
       "rkHighestRating": 2465,
       "winRate": 60.72,
@@ -225,40 +225,22 @@
       "rank": 12
     },
     {
-      "id": "estebanandres",
-      "username": "Estebanandres",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2313,
-          "games": 6492
-        }
-      },
-      "rkPerfCount": {
-        "all": 6492,
-        "win": 3902
-      },
-      "rkHighestRating": 2313,
-      "winRate": 60.1,
-      "rank": 13
-    },
-    {
       "id": "nataniel123",
       "username": "nataniel123",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2308,
-          "games": 70655
+          "rating": 2319,
+          "games": 70658
         }
       },
       "rkPerfCount": {
-        "all": 70655,
-        "win": 51544
+        "all": 70658,
+        "win": 51547
       },
       "rkHighestRating": 2395,
       "winRate": 72.95,
-      "rank": 14
+      "rank": 13
     },
     {
       "id": "ritvikv15",
@@ -276,7 +258,7 @@
       },
       "rkHighestRating": 2306,
       "winRate": 56.65,
-      "rank": 15
+      "rank": 14
     },
     {
       "id": "law17enforcer1",
@@ -294,7 +276,7 @@
       },
       "rkHighestRating": 2318,
       "winRate": 58.43,
-      "rank": 16
+      "rank": 15
     },
     {
       "id": "sydneyt",
@@ -312,25 +294,25 @@
       },
       "rkHighestRating": 2338,
       "winRate": 69.15,
-      "rank": 17
+      "rank": 16
     },
     {
-      "id": "eman67",
-      "username": "EMan67",
+      "id": "estebanandres",
+      "username": "Estebanandres",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2300,
-          "games": 2795
+          "rating": 2298,
+          "games": 6505
         }
       },
       "rkPerfCount": {
-        "all": 2795,
-        "win": 1821
+        "all": 6505,
+        "win": 3909
       },
-      "rkHighestRating": 2304,
-      "winRate": 65.15,
-      "rank": 18
+      "rkHighestRating": 2313,
+      "winRate": 60.09,
+      "rank": 17
     },
     {
       "id": "peanutbutter12345",
@@ -348,6 +330,24 @@
       },
       "rkHighestRating": 2376,
       "winRate": 65.27,
+      "rank": 18
+    },
+    {
+      "id": "eman67",
+      "username": "EMan67",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2290,
+          "games": 2806
+        }
+      },
+      "rkPerfCount": {
+        "all": 2806,
+        "win": 1828
+      },
+      "rkHighestRating": 2304,
+      "winRate": 65.15,
       "rank": 19
     },
     {
