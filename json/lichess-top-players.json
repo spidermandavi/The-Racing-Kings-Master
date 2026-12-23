@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-23T02:13:52.900165+00:00",
-  "lastSuccessfulUpdate": "2026-12-23T02:13:52.900165+00:00",
+  "updatedAt": "2026-12-23T09:50:42.976527+00:00",
+  "lastSuccessfulUpdate": "2026-12-23T09:50:42.976527+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -15,15 +15,15 @@
       "perfs": {
         "racingKings": {
           "rating": 2575,
-          "games": 14087
+          "games": 14088
         }
       },
       "rkPerfCount": {
-        "all": 14087,
-        "win": 7723
+        "all": 14088,
+        "win": 7724
       },
       "rkHighestRating": 2578,
-      "winRate": 54.82,
+      "winRate": 54.83,
       "rank": 1
     },
     {
@@ -194,13 +194,13 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2344,
-          "games": 5339
+          "rating": 2346,
+          "games": 5340
         }
       },
       "rkPerfCount": {
-        "all": 5339,
-        "win": 3491
+        "all": 5340,
+        "win": 3492
       },
       "rkHighestRating": 2481,
       "winRate": 65.39,
@@ -212,35 +212,17 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2326,
-          "games": 5186
+          "rating": 2328,
+          "games": 5228
         }
       },
       "rkPerfCount": {
-        "all": 5186,
-        "win": 3719
+        "all": 5228,
+        "win": 3753
       },
       "rkHighestRating": 2459,
-      "winRate": 71.71,
+      "winRate": 71.79,
       "rank": 12
-    },
-    {
-      "id": "sydneyt",
-      "username": "SydneyT",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2323,
-          "games": 2575
-        }
-      },
-      "rkPerfCount": {
-        "all": 2575,
-        "win": 1805
-      },
-      "rkHighestRating": 2338,
-      "winRate": 70.1,
-      "rank": 13
     },
     {
       "id": "controllerofficial77",
@@ -258,6 +240,24 @@
       },
       "rkHighestRating": 2472,
       "winRate": 59.86,
+      "rank": 13
+    },
+    {
+      "id": "sydneyt",
+      "username": "SydneyT",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2320,
+          "games": 2615
+        }
+      },
+      "rkPerfCount": {
+        "all": 2615,
+        "win": 1837
+      },
+      "rkHighestRating": 2338,
+      "winRate": 70.25,
       "rank": 14
     },
     {
@@ -315,6 +315,24 @@
       "rank": 17
     },
     {
+      "id": "aliakbar_2025",
+      "username": "aliakbar_2025",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2284,
+          "games": 5330
+        }
+      },
+      "rkPerfCount": {
+        "all": 5330,
+        "win": 3230
+      },
+      "rkHighestRating": 2461,
+      "winRate": 60.6,
+      "rank": 18
+    },
+    {
       "id": "law17enforcer1",
       "username": "Law17Enforcer1",
       "title": null,
@@ -330,24 +348,6 @@
       },
       "rkHighestRating": 2336,
       "winRate": 58.45,
-      "rank": 18
-    },
-    {
-      "id": "aliakbar_2025",
-      "username": "aliakbar_2025",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2281,
-          "games": 5317
-        }
-      },
-      "rkPerfCount": {
-        "all": 5317,
-        "win": 3220
-      },
-      "rkHighestRating": 2461,
-      "winRate": 60.56,
       "rank": 19
     },
     {
