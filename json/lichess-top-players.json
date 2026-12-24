@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-24T03:11:46.596191+00:00",
-  "lastSuccessfulUpdate": "2026-12-24T03:11:46.596191+00:00",
+  "updatedAt": "2026-12-24T11:23:54.485577+00:00",
+  "lastSuccessfulUpdate": "2026-12-24T11:23:54.485577+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -14,16 +14,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2550,
-          "games": 14202
+          "rating": 2490,
+          "games": 14314
         }
       },
       "rkPerfCount": {
-        "all": 14202,
-        "win": 7817
+        "all": 14314,
+        "win": 7889
       },
       "rkHighestRating": 2592,
-      "winRate": 55.04,
+      "winRate": 55.11,
       "rank": 1
     },
     {
@@ -81,24 +81,6 @@
       "rank": 4
     },
     {
-      "id": "gleb_momot",
-      "username": "Gleb_Momot",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2432,
-          "games": 11309
-        }
-      },
-      "rkPerfCount": {
-        "all": 11309,
-        "win": 6683
-      },
-      "rkHighestRating": 2459,
-      "winRate": 59.09,
-      "rank": 5
-    },
-    {
       "id": "panagiskosmatos",
       "username": "panagiskosmatos",
       "title": null,
@@ -114,7 +96,43 @@
       },
       "rkHighestRating": 2465,
       "winRate": 60.73,
+      "rank": 5
+    },
+    {
+      "id": "controllerofficial77",
+      "username": "ControllerOfficial77",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2413,
+          "games": 5868
+        }
+      },
+      "rkPerfCount": {
+        "all": 5868,
+        "win": 3516
+      },
+      "rkHighestRating": 2472,
+      "winRate": 59.92,
       "rank": 6
+    },
+    {
+      "id": "gleb_momot",
+      "username": "Gleb_Momot",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2412,
+          "games": 11394
+        }
+      },
+      "rkPerfCount": {
+        "all": 11394,
+        "win": 6720
+      },
+      "rkHighestRating": 2465,
+      "winRate": 58.98,
+      "rank": 7
     },
     {
       "id": "mete0ra_return",
@@ -132,7 +150,7 @@
       },
       "rkHighestRating": 2442,
       "winRate": 72.37,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "gautham_a",
@@ -140,17 +158,17 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2409,
-          "games": 4043
+          "rating": 2406,
+          "games": 4052
         }
       },
       "rkPerfCount": {
-        "all": 4043,
-        "win": 2169
+        "all": 4052,
+        "win": 2174
       },
       "rkHighestRating": 2460,
       "winRate": 53.65,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "playanotherone",
@@ -168,7 +186,7 @@
       },
       "rkHighestRating": 2433,
       "winRate": 66.69,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "oscarsm80",
@@ -186,24 +204,6 @@
       },
       "rkHighestRating": 2517,
       "winRate": 52.98,
-      "rank": 10
-    },
-    {
-      "id": "controllerofficial77",
-      "username": "ControllerOfficial77",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2375,
-          "games": 5833
-        }
-      },
-      "rkPerfCount": {
-        "all": 5833,
-        "win": 3496
-      },
-      "rkHighestRating": 2472,
-      "winRate": 59.93,
       "rank": 11
     },
     {
@@ -266,35 +266,17 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2339,
-          "games": 5378
+          "rating": 2335,
+          "games": 5380
         }
       },
       "rkPerfCount": {
-        "all": 5378,
-        "win": 3841
+        "all": 5380,
+        "win": 3842
       },
       "rkHighestRating": 2459,
-      "winRate": 71.42,
+      "winRate": 71.41,
       "rank": 15
-    },
-    {
-      "id": "sydneyt",
-      "username": "SydneyT",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2332,
-          "games": 2628
-        }
-      },
-      "rkPerfCount": {
-        "all": 2628,
-        "win": 1848
-      },
-      "rkHighestRating": 2338,
-      "winRate": 70.32,
-      "rank": 16
     },
     {
       "id": "cybershredder",
@@ -302,16 +284,34 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2317,
-          "games": 35023
+          "rating": 2322,
+          "games": 35031
         }
       },
       "rkPerfCount": {
-        "all": 35023,
-        "win": 25653
+        "all": 35031,
+        "win": 25658
       },
       "rkHighestRating": 2570,
-      "winRate": 73.25,
+      "winRate": 73.24,
+      "rank": 16
+    },
+    {
+      "id": "sydneyt",
+      "username": "SydneyT",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2314,
+          "games": 2708
+        }
+      },
+      "rkPerfCount": {
+        "all": 2708,
+        "win": 1911
+      },
+      "rkHighestRating": 2338,
+      "winRate": 70.57,
       "rank": 17
     },
     {
@@ -338,34 +338,34 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2301,
-          "games": 39081
+          "rating": 2303,
+          "games": 39087
         }
       },
       "rkPerfCount": {
-        "all": 39081,
-        "win": 28374
+        "all": 39087,
+        "win": 28380
       },
       "rkHighestRating": 2332,
-      "winRate": 72.6,
+      "winRate": 72.61,
       "rank": 19
     },
     {
-      "id": "eman67-2",
-      "username": "EMan67-2",
+      "id": "cherryghost1108",
+      "username": "cherryghost1108",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2297,
-          "games": 94
+          "rating": 2298,
+          "games": 6419
         }
       },
       "rkPerfCount": {
-        "all": 94,
-        "win": 69
+        "all": 6419,
+        "win": 3489
       },
-      "rkHighestRating": 2299,
-      "winRate": 73.4,
+      "rkHighestRating": 2336,
+      "winRate": 54.35,
       "rank": 20
     }
   ]
