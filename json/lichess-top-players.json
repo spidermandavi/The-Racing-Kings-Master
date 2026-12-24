@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-23T22:50:45.092626+00:00",
-  "lastSuccessfulUpdate": "2026-12-23T22:50:45.092626+00:00",
+  "updatedAt": "2026-12-24T03:11:46.596191+00:00",
+  "lastSuccessfulUpdate": "2026-12-24T03:11:46.596191+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -284,16 +284,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2330,
-          "games": 2622
+          "rating": 2332,
+          "games": 2628
         }
       },
       "rkPerfCount": {
-        "all": 2622,
-        "win": 1842
+        "all": 2628,
+        "win": 1848
       },
       "rkHighestRating": 2338,
-      "winRate": 70.25,
+      "winRate": 70.32,
       "rank": 16
     },
     {
@@ -320,16 +320,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2305,
-          "games": 6526
+          "rating": 2307,
+          "games": 6529
         }
       },
       "rkPerfCount": {
-        "all": 6526,
-        "win": 3926
+        "all": 6529,
+        "win": 3929
       },
       "rkHighestRating": 2319,
-      "winRate": 60.16,
+      "winRate": 60.18,
       "rank": 18
     },
     {
@@ -351,21 +351,21 @@
       "rank": 19
     },
     {
-      "id": "peanutbutter12345",
-      "username": "Peanutbutter12345",
+      "id": "eman67-2",
+      "username": "EMan67-2",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2295,
-          "games": 4124
+          "rating": 2297,
+          "games": 94
         }
       },
       "rkPerfCount": {
-        "all": 4124,
-        "win": 2692
+        "all": 94,
+        "win": 69
       },
-      "rkHighestRating": 2376,
-      "winRate": 65.28,
+      "rkHighestRating": 2299,
+      "winRate": 73.4,
       "rank": 20
     }
   ]
