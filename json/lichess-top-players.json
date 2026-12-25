@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-25T19:45:56.172950+00:00",
-  "lastSuccessfulUpdate": "2026-12-25T19:45:56.172950+00:00",
+  "updatedAt": "2026-12-25T23:54:18.929131+00:00",
+  "lastSuccessfulUpdate": "2026-12-25T23:54:18.929131+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -14,16 +14,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2485,
-          "games": 14879
+          "rating": 2491,
+          "games": 14881
         }
       },
       "rkPerfCount": {
-        "all": 14879,
-        "win": 10786
+        "all": 14881,
+        "win": 10788
       },
       "rkHighestRating": 2542,
-      "winRate": 72.49,
+      "winRate": 72.5,
       "rank": 1
     },
     {
@@ -212,16 +212,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2358,
-          "games": 416
+          "rating": 2351,
+          "games": 420
         }
       },
       "rkPerfCount": {
-        "all": 416,
-        "win": 254
+        "all": 420,
+        "win": 256
       },
       "rkHighestRating": 2358,
-      "winRate": 61.06,
+      "winRate": 60.95,
       "rank": 12
     },
     {
@@ -333,24 +333,6 @@
       "rank": 18
     },
     {
-      "id": "sydneyt",
-      "username": "SydneyT",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2300,
-          "games": 2932
-        }
-      },
-      "rkPerfCount": {
-        "all": 2932,
-        "win": 2071
-      },
-      "rkHighestRating": 2338,
-      "winRate": 70.63,
-      "rank": 19
-    },
-    {
       "id": "eman67-2",
       "username": "EMan67-2",
       "title": null,
@@ -366,6 +348,24 @@
       },
       "rkHighestRating": 2299,
       "winRate": 73.4,
+      "rank": 19
+    },
+    {
+      "id": "peanutbutter12345",
+      "username": "Peanutbutter12345",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2295,
+          "games": 4124
+        }
+      },
+      "rkPerfCount": {
+        "all": 4124,
+        "win": 2692
+      },
+      "rkHighestRating": 2376,
+      "winRate": 65.28,
       "rank": 20
     }
   ]
