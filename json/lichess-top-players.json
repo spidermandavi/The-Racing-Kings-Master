@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-24T23:26:21.086967+00:00",
-  "lastSuccessfulUpdate": "2026-12-24T23:26:21.086967+00:00",
+  "updatedAt": "2026-12-25T05:50:15.417225+00:00",
+  "lastSuccessfulUpdate": "2026-12-25T05:50:15.417225+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -297,24 +297,6 @@
       "rank": 16
     },
     {
-      "id": "estebanandres",
-      "username": "Estebanandres",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2310,
-          "games": 6547
-        }
-      },
-      "rkPerfCount": {
-        "all": 6547,
-        "win": 3944
-      },
-      "rkHighestRating": 2319,
-      "winRate": 60.24,
-      "rank": 17
-    },
-    {
       "id": "cemalziya027",
       "username": "CemalZiya027",
       "title": null,
@@ -330,7 +312,7 @@
       },
       "rkHighestRating": 2387,
       "winRate": 58.03,
-      "rank": 18
+      "rank": 17
     },
     {
       "id": "comeback786",
@@ -338,17 +320,17 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2301,
-          "games": 39122
+          "rating": 2307,
+          "games": 39129
         }
       },
       "rkPerfCount": {
-        "all": 39122,
-        "win": 28409
+        "all": 39129,
+        "win": 28415
       },
       "rkHighestRating": 2332,
       "winRate": 72.62,
-      "rank": 19
+      "rank": 18
     },
     {
       "id": "cherryghost1108",
@@ -366,6 +348,24 @@
       },
       "rkHighestRating": 2336,
       "winRate": 54.45,
+      "rank": 19
+    },
+    {
+      "id": "eman67-2",
+      "username": "EMan67-2",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2297,
+          "games": 94
+        }
+      },
+      "rkPerfCount": {
+        "all": 94,
+        "win": 69
+      },
+      "rkHighestRating": 2299,
+      "winRate": 73.4,
       "rank": 20
     }
   ]
