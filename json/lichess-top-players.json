@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-26T05:42:59.078730+00:00",
-  "lastSuccessfulUpdate": "2026-12-26T05:42:59.078730+00:00",
+  "updatedAt": "2026-12-26T12:52:29.804632+00:00",
+  "lastSuccessfulUpdate": "2026-12-26T12:52:29.804632+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -68,12 +68,12 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2444,
-          "games": 14353
+          "rating": 2434,
+          "games": 14354
         }
       },
       "rkPerfCount": {
-        "all": 14353,
+        "all": 14354,
         "win": 7906
       },
       "rkHighestRating": 2592,
@@ -207,6 +207,24 @@
       "rank": 11
     },
     {
+      "id": "margarita2015s",
+      "username": "Margarita2015s",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2362,
+          "games": 5517
+        }
+      },
+      "rkPerfCount": {
+        "all": 5517,
+        "win": 3906
+      },
+      "rkHighestRating": 2459,
+      "winRate": 70.8,
+      "rank": 12
+    },
+    {
       "id": "cybershredder",
       "username": "CyberShredder",
       "title": null,
@@ -222,7 +240,25 @@
       },
       "rkHighestRating": 2570,
       "winRate": 73.24,
-      "rank": 12
+      "rank": 13
+    },
+    {
+      "id": "isabel_de_castilla",
+      "username": "Isabel_de_Castilla",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2351,
+          "games": 5368
+        }
+      },
+      "rkPerfCount": {
+        "all": 5368,
+        "win": 3511
+      },
+      "rkHighestRating": 2481,
+      "winRate": 65.41,
+      "rank": 14
     },
     {
       "id": "murder_cms",
@@ -240,25 +276,7 @@
       },
       "rkHighestRating": 2358,
       "winRate": 60.95,
-      "rank": 13
-    },
-    {
-      "id": "isabel_de_castilla",
-      "username": "Isabel_de_Castilla",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2347,
-          "games": 5367
-        }
-      },
-      "rkPerfCount": {
-        "all": 5367,
-        "win": 3510
-      },
-      "rkHighestRating": 2481,
-      "winRate": 65.4,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "sixsevenaura",
@@ -276,24 +294,6 @@
       },
       "rkHighestRating": 2353,
       "winRate": 66.67,
-      "rank": 15
-    },
-    {
-      "id": "cemalziya027",
-      "username": "CemalZiya027",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2310,
-          "games": 10447
-        }
-      },
-      "rkPerfCount": {
-        "all": 10447,
-        "win": 6062
-      },
-      "rkHighestRating": 2387,
-      "winRate": 58.03,
       "rank": 16
     },
     {
@@ -315,24 +315,6 @@
       "rank": 17
     },
     {
-      "id": "margarita2015s",
-      "username": "Margarita2015s",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2307,
-          "games": 5443
-        }
-      },
-      "rkPerfCount": {
-        "all": 5443,
-        "win": 3855
-      },
-      "rkHighestRating": 2459,
-      "winRate": 70.82,
-      "rank": 18
-    },
-    {
       "id": "eman67-2",
       "username": "EMan67-2",
       "title": null,
@@ -348,7 +330,7 @@
       },
       "rkHighestRating": 2299,
       "winRate": 73.47,
-      "rank": 19
+      "rank": 18
     },
     {
       "id": "peanutbutter12345",
@@ -366,6 +348,24 @@
       },
       "rkHighestRating": 2376,
       "winRate": 65.28,
+      "rank": 19
+    },
+    {
+      "id": "a-red-panda",
+      "username": "A-Red-Panda",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2293,
+          "games": 317
+        }
+      },
+      "rkPerfCount": {
+        "all": 317,
+        "win": 191
+      },
+      "rkHighestRating": 2293,
+      "winRate": 60.25,
       "rank": 20
     }
   ]
