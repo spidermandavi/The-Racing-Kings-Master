@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-28T18:55:56.541161+00:00",
-  "lastSuccessfulUpdate": "2026-12-28T18:55:56.541161+00:00",
+  "updatedAt": "2026-12-29T02:20:33.656309+00:00",
+  "lastSuccessfulUpdate": "2026-12-29T02:20:33.656309+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -81,6 +81,24 @@
       "rank": 4
     },
     {
+      "id": "margarita2015s",
+      "username": "Margarita2015s",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2433,
+          "games": 5720
+        }
+      },
+      "rkPerfCount": {
+        "all": 5720,
+        "win": 4075
+      },
+      "rkHighestRating": 2459,
+      "winRate": 71.24,
+      "rank": 5
+    },
+    {
       "id": "gautham_a",
       "username": "Gautham_A",
       "title": null,
@@ -96,24 +114,6 @@
       },
       "rkHighestRating": 2460,
       "winRate": 53.76,
-      "rank": 5
-    },
-    {
-      "id": "margarita2015s",
-      "username": "Margarita2015s",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2423,
-          "games": 5702
-        }
-      },
-      "rkPerfCount": {
-        "all": 5702,
-        "win": 4058
-      },
-      "rkHighestRating": 2459,
-      "winRate": 71.17,
       "rank": 6
     },
     {
@@ -279,22 +279,40 @@
       "rank": 15
     },
     {
+      "id": "sydneyt",
+      "username": "SydneyT",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2321,
+          "games": 3365
+        }
+      },
+      "rkPerfCount": {
+        "all": 3365,
+        "win": 2384
+      },
+      "rkHighestRating": 2338,
+      "winRate": 70.85,
+      "rank": 16
+    },
+    {
       "id": "cemalziya027",
       "username": "CemalZiya027",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2315,
-          "games": 10680
+          "rating": 2318,
+          "games": 10682
         }
       },
       "rkPerfCount": {
-        "all": 10680,
-        "win": 6186
+        "all": 10682,
+        "win": 6188
       },
       "rkHighestRating": 2387,
-      "winRate": 57.92,
-      "rank": 16
+      "winRate": 57.93,
+      "rank": 17
     },
     {
       "id": "vibranium18",
@@ -302,34 +320,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2312,
-          "games": 12240
+          "rating": 2314,
+          "games": 12241
         }
       },
       "rkPerfCount": {
-        "all": 12240,
-        "win": 6611
+        "all": 12241,
+        "win": 6612
       },
       "rkHighestRating": 2327,
-      "winRate": 54.01,
-      "rank": 17
-    },
-    {
-      "id": "sydneyt",
-      "username": "SydneyT",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2311,
-          "games": 3363
-        }
-      },
-      "rkPerfCount": {
-        "all": 3363,
-        "win": 2382
-      },
-      "rkHighestRating": 2338,
-      "winRate": 70.83,
+      "winRate": 54.02,
       "rank": 18
     },
     {
@@ -339,33 +339,33 @@
       "perfs": {
         "racingKings": {
           "rating": 2305,
-          "games": 70999
+          "games": 71000
         }
       },
       "rkPerfCount": {
-        "all": 70999,
-        "win": 51813
+        "all": 71000,
+        "win": 51814
       },
       "rkHighestRating": 2395,
       "winRate": 72.98,
       "rank": 19
     },
     {
-      "id": "eman67-2",
-      "username": "EMan67-2",
+      "id": "peanutbutter12345",
+      "username": "Peanutbutter12345",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2300,
-          "games": 104
+          "rating": 2295,
+          "games": 4124
         }
       },
       "rkPerfCount": {
-        "all": 104,
-        "win": 77
+        "all": 4124,
+        "win": 2692
       },
-      "rkHighestRating": 2302,
-      "winRate": 74.04,
+      "rkHighestRating": 2376,
+      "winRate": 65.28,
       "rank": 20
     }
   ]
