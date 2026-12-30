@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-30T07:50:40.191255+00:00",
-  "lastSuccessfulUpdate": "2026-12-30T07:50:40.191255+00:00",
+  "updatedAt": "2026-12-30T15:59:36.943429+00:00",
+  "lastSuccessfulUpdate": "2026-12-30T15:59:36.943429+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -27,6 +27,24 @@
       "rank": 1
     },
     {
+      "id": "margarita2015s",
+      "username": "Margarita2015s",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2469,
+          "games": 5862
+        }
+      },
+      "rkPerfCount": {
+        "all": 5862,
+        "win": 4193
+      },
+      "rkHighestRating": 2469,
+      "winRate": 71.53,
+      "rank": 2
+    },
+    {
       "id": "maniontop",
       "username": "ManiOnTop",
       "title": null,
@@ -42,24 +60,6 @@
       },
       "rkHighestRating": 2509,
       "winRate": 75.54,
-      "rank": 2
-    },
-    {
-      "id": "margarita2015s",
-      "username": "Margarita2015s",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2455,
-          "games": 5812
-        }
-      },
-      "rkPerfCount": {
-        "all": 5812,
-        "win": 4147
-      },
-      "rkHighestRating": 2459,
-      "winRate": 71.35,
       "rank": 3
     },
     {
@@ -284,13 +284,13 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2342,
-          "games": 35086
+          "rating": 2334,
+          "games": 35093
         }
       },
       "rkPerfCount": {
-        "all": 35086,
-        "win": 25693
+        "all": 35093,
+        "win": 25697
       },
       "rkHighestRating": 2570,
       "winRate": 73.23,
@@ -320,16 +320,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2320,
-          "games": 3455
+          "rating": 2326,
+          "games": 3468
         }
       },
       "rkPerfCount": {
-        "all": 3455,
-        "win": 2461
+        "all": 3468,
+        "win": 2473
       },
       "rkHighestRating": 2338,
-      "winRate": 71.23,
+      "winRate": 71.31,
       "rank": 18
     },
     {
@@ -338,13 +338,13 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2307,
-          "games": 71048
+          "rating": 2308,
+          "games": 71050
         }
       },
       "rkPerfCount": {
-        "all": 71048,
-        "win": 51852
+        "all": 71050,
+        "win": 51854
       },
       "rkHighestRating": 2395,
       "winRate": 72.98,
