@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2026-12-31T02:33:56.347873+00:00",
-  "lastSuccessfulUpdate": "2026-12-31T02:33:56.347873+00:00",
+  "updatedAt": "2026-12-31T10:39:34.529273+00:00",
+  "lastSuccessfulUpdate": "2026-12-31T10:39:34.529273+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -27,6 +27,24 @@
       "rank": 1
     },
     {
+      "id": "margarita2015s",
+      "username": "Margarita2015s",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2470,
+          "games": 5939
+        }
+      },
+      "rkPerfCount": {
+        "all": 5939,
+        "win": 4247
+      },
+      "rkHighestRating": 2470,
+      "winRate": 71.51,
+      "rank": 2
+    },
+    {
       "id": "maniontop",
       "username": "ManiOnTop",
       "title": null,
@@ -42,24 +60,6 @@
       },
       "rkHighestRating": 2509,
       "winRate": 75.54,
-      "rank": 2
-    },
-    {
-      "id": "margarita2015s",
-      "username": "Margarita2015s",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2455,
-          "games": 5887
-        }
-      },
-      "rkPerfCount": {
-        "all": 5887,
-        "win": 4201
-      },
-      "rkHighestRating": 2469,
-      "winRate": 71.36,
       "rank": 3
     },
     {
@@ -99,24 +99,6 @@
       "rank": 5
     },
     {
-      "id": "gautham_a",
-      "username": "Gautham_A",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2434,
-          "games": 4094
-        }
-      },
-      "rkPerfCount": {
-        "all": 4094,
-        "win": 2201
-      },
-      "rkHighestRating": 2460,
-      "winRate": 53.76,
-      "rank": 6
-    },
-    {
       "id": "cr0c0d1l3",
       "username": "cr0c0d1l3",
       "title": null,
@@ -132,6 +114,24 @@
       },
       "rkHighestRating": 2592,
       "winRate": 55.08,
+      "rank": 6
+    },
+    {
+      "id": "gautham_a",
+      "username": "Gautham_A",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2426,
+          "games": 4095
+        }
+      },
+      "rkPerfCount": {
+        "all": 4095,
+        "win": 2201
+      },
+      "rkHighestRating": 2460,
+      "winRate": 53.75,
       "rank": 7
     },
     {
@@ -248,13 +248,13 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2357,
-          "games": 35098
+          "rating": 2361,
+          "games": 35101
         }
       },
       "rkPerfCount": {
-        "all": 35098,
-        "win": 25702
+        "all": 35101,
+        "win": 25704
       },
       "rkHighestRating": 2570,
       "winRate": 73.23,
@@ -284,16 +284,16 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2314,
-          "games": 71051
+          "rating": 2323,
+          "games": 71068
         }
       },
       "rkPerfCount": {
-        "all": 71051,
-        "win": 51855
+        "all": 71068,
+        "win": 51870
       },
       "rkHighestRating": 2395,
-      "winRate": 72.98,
+      "winRate": 72.99,
       "rank": 16
     },
     {
@@ -333,6 +333,24 @@
       "rank": 18
     },
     {
+      "id": "sydneyt",
+      "username": "SydneyT",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2303,
+          "games": 3595
+        }
+      },
+      "rkPerfCount": {
+        "all": 3595,
+        "win": 2561
+      },
+      "rkHighestRating": 2346,
+      "winRate": 71.24,
+      "rank": 19
+    },
+    {
       "id": "law17enforcer1",
       "username": "Law17Enforcer1",
       "title": null,
@@ -348,24 +366,6 @@
       },
       "rkHighestRating": 2336,
       "winRate": 58.46,
-      "rank": 19
-    },
-    {
-      "id": "a-red-panda",
-      "username": "A-Red-Panda",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2293,
-          "games": 317
-        }
-      },
-      "rkPerfCount": {
-        "all": 317,
-        "win": 191
-      },
-      "rkHighestRating": 2293,
-      "winRate": 60.25,
       "rank": 20
     }
   ]
