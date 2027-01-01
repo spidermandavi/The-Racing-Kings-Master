@@ -3,8 +3,8 @@
   "endpoint": "https://lichess.org/api/player/top/20/racingKings",
   "variant": "Racing Kings",
   "limit": 20,
-  "updatedAt": "2027-01-01T17:17:56.496887+00:00",
-  "lastSuccessfulUpdate": "2027-01-01T17:17:56.496887+00:00",
+  "updatedAt": "2027-01-01T23:30:11.170796+00:00",
+  "lastSuccessfulUpdate": "2027-01-01T23:30:11.170796+00:00",
   "health": "healthy",
   "errors": {},
   "players": [
@@ -171,6 +171,24 @@
       "rank": 9
     },
     {
+      "id": "murder_cms",
+      "username": "Murder_CMS",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2395,
+          "games": 486
+        }
+      },
+      "rkPerfCount": {
+        "all": 486,
+        "win": 312
+      },
+      "rkHighestRating": 2396,
+      "winRate": 64.2,
+      "rank": 10
+    },
+    {
       "id": "isabel_de_castilla",
       "username": "Isabel_de_Castilla",
       "title": null,
@@ -186,24 +204,6 @@
       },
       "rkHighestRating": 2481,
       "winRate": 65.55,
-      "rank": 10
-    },
-    {
-      "id": "murder_cms",
-      "username": "Murder_CMS",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2388,
-          "games": 476
-        }
-      },
-      "rkPerfCount": {
-        "all": 476,
-        "win": 304
-      },
-      "rkHighestRating": 2388,
-      "winRate": 63.87,
       "rank": 11
     },
     {
@@ -225,6 +225,24 @@
       "rank": 12
     },
     {
+      "id": "ne-formal",
+      "username": "Ne-Formal",
+      "title": null,
+      "perfs": {
+        "racingKings": {
+          "rating": 2357,
+          "games": 48
+        }
+      },
+      "rkPerfCount": {
+        "all": 48,
+        "win": 35
+      },
+      "rkHighestRating": 2381,
+      "winRate": 72.92,
+      "rank": 13
+    },
+    {
       "id": "cybershredder",
       "username": "CyberShredder",
       "title": null,
@@ -240,7 +258,7 @@
       },
       "rkHighestRating": 2570,
       "winRate": 73.22,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "nataniel123",
@@ -248,35 +266,35 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2333,
-          "games": 71075
+          "rating": 2340,
+          "games": 71088
         }
       },
       "rkPerfCount": {
-        "all": 71075,
-        "win": 51877
+        "all": 71088,
+        "win": 51890
       },
       "rkHighestRating": 2395,
       "winRate": 72.99,
-      "rank": 14
+      "rank": 15
     },
     {
-      "id": "cemalziya027",
-      "username": "CemalZiya027",
+      "id": "sydneyt",
+      "username": "SydneyT",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2308,
-          "games": 10774
+          "rating": 2316,
+          "games": 3845
         }
       },
       "rkPerfCount": {
-        "all": 10774,
-        "win": 6247
+        "all": 3845,
+        "win": 2724
       },
-      "rkHighestRating": 2387,
-      "winRate": 57.98,
-      "rank": 15
+      "rkHighestRating": 2346,
+      "winRate": 70.85,
+      "rank": 16
     },
     {
       "id": "estebanandres",
@@ -284,17 +302,17 @@
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2307,
-          "games": 6660
+          "rating": 2305,
+          "games": 6668
         }
       },
       "rkPerfCount": {
-        "all": 6660,
-        "win": 4027
+        "all": 6668,
+        "win": 4032
       },
       "rkHighestRating": 2319,
       "winRate": 60.47,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "aayan849",
@@ -312,25 +330,25 @@
       },
       "rkHighestRating": 2305,
       "winRate": 58.58,
-      "rank": 17
+      "rank": 18
     },
     {
-      "id": "sydneyt",
-      "username": "SydneyT",
+      "id": "cemalziya027",
+      "username": "CemalZiya027",
       "title": null,
       "perfs": {
         "racingKings": {
-          "rating": 2300,
-          "games": 3820
+          "rating": 2293,
+          "games": 10778
         }
       },
       "rkPerfCount": {
-        "all": 3820,
-        "win": 2701
+        "all": 10778,
+        "win": 6248
       },
-      "rkHighestRating": 2346,
-      "winRate": 70.71,
-      "rank": 18
+      "rkHighestRating": 2387,
+      "winRate": 57.97,
+      "rank": 19
     },
     {
       "id": "aliakbar_2025",
@@ -348,24 +366,6 @@
       },
       "rkHighestRating": 2461,
       "winRate": 60.6,
-      "rank": 19
-    },
-    {
-      "id": "chess_lovers_67",
-      "username": "Chess_lovers_67",
-      "title": null,
-      "perfs": {
-        "racingKings": {
-          "rating": 2281,
-          "games": 100
-        }
-      },
-      "rkPerfCount": {
-        "all": 100,
-        "win": 77
-      },
-      "rkHighestRating": 2423,
-      "winRate": 77.0,
       "rank": 20
     }
   ]
